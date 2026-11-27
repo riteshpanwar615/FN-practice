@@ -1,0 +1,1036 @@
+html
+{
+ overflow-x: hidden;
+}
+body
+{
+  width: 100%;
+  height: 100%;
+}
+:root
+{
+  --blue-color: #03245F;
+  --blue-color-two: #0B5BCD;
+  
+}
+
+/* navber start*/
+.Farenexus-teamdata
+{
+  background: linear-gradient(white);
+  box-shadow: 0 0 20px #4381d752;
+  padding: 15px 0;
+  position: fixed;
+  z-index: 100;
+}
+
+.end-data .nav-ul
+{
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  float: left;
+  margin-bottom: 0;
+
+}
+.end-data .nav-ul .li-nav
+{
+  list-style-type: none;
+  text-decoration: none;
+  
+}
+.end-data .nav-ul .li-nav a
+{
+  list-style-type: none;
+  text-decoration: none;
+ color: var(--blue-color);
+ font-size: 19px;
+ font-weight: 600;
+  
+}
+.top-right-but button
+{
+  border: 1px solid var(--blue-color);
+  float: right;
+  color: var(--blue-color);
+  background-color: transparent;
+  border-radius: 9px;
+  padding: 6px 25px;
+  transition: 0.4s ease;
+  font-weight: 600;
+
+}
+.top-right-but button:hover
+{
+  background-color: var(--blue-color);
+  color: white;
+}
+.lift-logo img
+{
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  width: 200px;
+}
+/* button start*/
+.lift-logo .menu
+{
+  position: relative;
+  display: none;
+  cursor: pointer;
+  width: 35px;
+  height: 25px;
+  float: right;
+  
+}
+.menu span
+{
+  position: absolute;
+  border: 2px solid #000;
+  width: 100%;
+  height: 4px;
+  top: 22px;
+  right: 20px;
+}
+.menu span:nth-child(1)
+{
+   top: 0;
+  right: 0;
+    
+}
+.menu span:nth-child(2)
+{
+    top: 52%;
+    right: 0;
+    transform: translateY(-50%);
+}
+.menu span:nth-child(3)
+{
+    bottom: 0;
+    right: 0;
+}
+/* button end*/
+
+
+/* navber end*/
+
+/* Careers page start */
+.home-img
+{
+  background: url(../img/nexus.png);
+  background-position: center;
+  background-size: cover;
+  padding: 100px 0;
+}
+.box-career .careerdata h5 span
+{
+  box-shadow: 12px 12px 20px rgba(143, 203, 240, 0.114);
+  color: var(--blue-color-two);
+  padding: 3px 18px 6px 18px;
+  border-radius: 20px;
+  background: linear-gradient(to right,rgba(213, 224, 234, 0.698),white);
+  font-size: 18px;
+}
+.careerbox h1
+{
+  font-size: 65.right-arrow px;
+  color: var(--blue-color);
+  line-height: 1.1;
+  margin: 25px 0;
+
+}
+.careerbox h1 span
+{
+  color: var(--blue-color-two);
+}
+.careerbox p
+{
+  font-size: 23px;
+  color: var(--blue-color);
+  margin-bottom: 5px;
+}
+.two-but
+{
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.two-but button
+{
+  border: none;
+  padding: 8px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+
+}
+.two-but .open-but
+{
+  background-color: var(--blue-color);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: 0.4s ease;
+  border: 1px solid transparent;
+  flex-wrap: nowrap;
+}
+.two-but .open-but:hover
+{
+  background-color: #0B5BCD;
+  border: 1px solid #0B5BCD;
+  color: white;
+
+}
+.two-but .open-but i
+{
+  font-size: 25px;
+}
+.two-but .Culture-but
+{
+  background-color: transparent;
+  border: 1px solid var(--blue-color);
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--blue-color);
+  transition: 0.4s ease;
+}
+.two-but .Culture-but:hover
+{
+  background-color: var(--blue-color);
+  color: white;
+}
+/* Careers page end */
+
+/* job openings start */
+.table-data
+{
+  background: url(../img/table.img);
+  background-position: center;
+  background-size: cover;
+  padding: 50px 0 20px 0;
+}
+.table-data h2
+{
+  margin-bottom: 30px;
+}
+.table-data h2 span
+{
+  border-bottom: 1px solid #0B5BCD;
+  padding-bottom: 10px;
+  
+}
+.Farenexus-data
+{
+  box-shadow: 0 0 20px rgb(133, 181, 221);
+  border-radius: 15px;
+  padding: 30px;
+  background: white;
+}
+.navbar-nav
+{
+  margin-bottom: 30px;
+  
+}
+ .nav-li
+{
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 30px;
+
+}
+ .nav-li .nav-button
+ {
+  padding:  10px 35px 10px 35px;
+  box-shadow: 0 0 20px white;
+  color:var(--blue-color) ;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  transition: 0.4s ease;
+
+ }
+ .nav-li .nav-button:hover
+ {
+  background-color: var(--blue-color);
+  color: white;
+ }
+
+.nav-li .nav-button.active
+{
+  background-color: var(--blue-color);
+  color: white;
+
+}
+.fi {
+    width: 28px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+    background-size: cover;
+    margin-right: 10px;
+}
+
+.but-but button
+{
+  background-color: rgb(49, 93, 237);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  padding: 8px 35px;
+  border-radius: 50px;
+}
+/* job openings end */
+
+
+/* why work with us start */
+.data-class
+{
+  background-color: white;
+  text-align: center;
+  box-shadow: 8px 5px 20px rgba(201, 197, 197, 0.605);
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #79a7e844;
+  margin-bottom: 20px;
+  transition: 0.4s ease;
+  border-top: 5px solid #79a7e885;
+}
+.data-class:hover
+{
+  transform: translateY(-6px);
+}
+.code-icon i
+{
+  font-size: 45px;
+  color: var(--blue-color-two);
+}
+.textOne h2 span
+{
+  color: var(--blue-color-two);
+  border-bottom: 1px solid var(--blue-color-two);
+
+}
+
+.textOne h4
+{
+  padding-bottom: 15px;
+}
+.textOne p
+{
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 25px;
+}
+ h2 span
+{
+  color: var(--blue-color-two);
+}
+/* why work with us end */
+
+/* our hiring process start */
+.submit-data
+{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+  justify-content: space-between;
+  /* background-color: white;
+  box-shadow: 12px 12px 20px rgb(159, 150, 150); */
+  padding: 8px 15px 10px 15px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+
+}
+.text-three h2 span
+{
+    border-bottom: 1px solid var(--blue-color-two);
+}
+
+.Resume
+{
+  box-shadow: 0 0 20px rgb(171, 168, 168);
+  position: relative;
+  width: 240px;
+  height: 120px;
+  border-radius: 15px;
+  text-align: center;
+  padding-top: 35px;
+  border-top: 4px solid #03245F;
+}
+.Process-icon
+{
+  position: absolute;
+  top: -35px;
+  left:50%;
+  transform: translateX(-50%);
+}
+.submit-data .Resume i
+{
+  font-size: 30px;
+  color:white ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blue-color);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  
+
+}
+
+.right-arrow
+{
+  font-size: 28px;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #bdd2ef63;
+  border-radius: 50%;
+}
+
+/* our hiring process end */
+/* Ready to jion our team stat */
+
+.join-ourTeam
+{
+  background:linear-gradient(rgba(0, 110, 255, 0.351)) , url(../img/jointeam.png);
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  padding: 25px 0;
+  
+}
+.team-join
+{
+  text-align: center;
+  margin-top: 50px;
+}
+.team-join .send-resume
+{
+  background-color: white;
+  color: rgba(0, 0, 255, 0.813);
+  border: none;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.4s ease;
+}
+.team-join .send-resume:hover
+{
+  background-color: var(--blue-color);
+  color: white;
+}
+.team-join .send-resume i
+{
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.team-join h2
+{
+  color: white;
+}
+.team-join h2 span
+{
+  color: rgb(33, 60, 216);
+}
+.team-join p
+{
+  font-family:Arial, Helvetica, sans-serif ;
+  font-size: 17px;
+  font-weight: 500;
+}
+/* Ready to jion our team end */
+
+
+
+
+
+
+/* what our team says start */
+.text-four h2 span
+{
+  border-bottom: 1px solid #0B5BCD;
+}
+.your-class{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.your-class .card-box
+{
+  background: linear-gradient(to right,rgba(175, 212, 233, 0.367));
+  padding: 20px 10px;
+  border-radius: 20px;
+  margin-right: 10px;
+  border: 2px solid #0b5ccd14;
+}
+
+/* Each element wrapper */
+.your-class .element {
+  height: auto;       
+  width: auto;            
+  margin: 0 10px;
+  border-radius: 5px;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+/* Images inside the slider */
+.your-class .element img {
+  max-height: 100%;      
+  max-width: 100%;       
+  object-fit: contain;   
+  transition: transform 0.3s ease;
+  height: 100px;
+  width: 100px;
+  
+}
+
+/* Hover effect
+.your-class .element img:hover {
+  transform: scale(1.05);
+} */
+.element .img-box 
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.element .team-data
+{
+  margin-left: 120px;
+}
+.element .team-data .stars
+{
+  color: gold;
+}
+/* what our team says end */
+
+
+/* Farenexus-data  start*/
+
+.job-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    
+}
+.Farenexus-data .position-table
+{
+  display: none;
+}
+.Farenexus-data .position-table.active
+{
+  display: block;
+  animation:cardAnim 0.3s linear forwards;
+}
+@keyframes cardAnim
+{
+  from
+  {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to
+  {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.job-table tr {
+    border-bottom: 1px solid #dce4ee;
+    flex-wrap: wrap;
+}
+
+.job-table td {
+    padding: 9px 15px;
+    color: #101b35;
+    font-size: 16px;
+    font-weight: 600;
+    flex-wrap: wrap;
+}
+.job-table tr td i
+{
+  font-size: 25px;
+  color: var(--blue-color-two);
+  margin-right: 10px;
+}
+
+.job-title {
+    width: 42%;
+}
+
+.department {
+    width: 35%;
+}
+
+.action {
+    text-align: right;
+    width: 23%;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 120px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #111a35;
+    flex-wrap: wrap;
+}
+
+.badge i {
+    font-size: 17px;
+}
+
+.development {
+    background: #e8e1ff;
+}
+
+.devops {
+    background: #d1f6e8;
+}
+
+.support {
+    background: #fff0c4;
+}
+
+.security {
+    background: #ffe0e4;
+}
+
+.quality {
+    background: #e8e1ff;
+}
+
+.marketing {
+    background: #d1f6e8;
+}
+
+.view-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 17px;
+    border: 1px solid #3978a9;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #102448;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.view-btn:hover {
+    background: var(--blue-color);
+    color: white;
+}
+
+@media(max-width: 600px) {
+   
+    .job-table td {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+
+    .badge {
+        min-width: auto;
+        padding: 5px 7px;
+        gap: 4px;
+        font-size: 11px;
+        flex-wrap: wrap;
+    }
+
+    .view-btn {
+        padding: 6px 8px;
+        gap: 4px;
+        font-size: 11px;
+    }
+}
+
+
+
+.data-skills h2
+{
+  font-size: 60px;
+  color: var(--blue-color);
+}
+.data-skills p
+{
+  font-size: 22px;
+  color: var(--blue-color);
+}
+.build-box 
+{
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.build-box .icon i
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  font-size: 40px;
+  background-color: var(--blue-color);
+  color: white;
+  border-radius: 12px;
+}
+
+
+/* Farenexus-data end*/
+
+
+
+ @media screen and (max-width:1400px)
+{
+    .Resume
+{
+  box-shadow: 0 0 20px rgb(171, 168, 168);
+  position: relative;
+  width: 350px;
+  height: 120px;
+  border-radius: 15px;
+  text-align: center;
+  padding-top: 35px;
+  margin-bottom: 35px;
+}
+ .out-box2
+  {
+    display: none;
+  }
+}
+
+ @media screen and (max-width:1200px)
+ {
+  .careerbox h1
+  {
+    font-size: 60px;
+    color: var(--blue-color);
+  }
+  .submit-data
+  {
+    justify-content:space-between;
+  }
+  .out-box2
+  {
+    display: none;
+  }
+  .Resume
+{
+  box-shadow: 0 0 20px rgb(171, 168, 168);
+  position: relative;
+  width: 280px;
+  height: 120px;
+  border-radius: 15px;
+  text-align: center;
+  padding-top: 35px;
+  margin-bottom: 35px;
+}
+.top-right-but button
+{
+  border: 1px solid var(--blue-color);
+  float: right;
+  color: var(--blue-color);
+  background-color: transparent;
+  border-radius: 9px;
+  padding: 6px 15px;
+  transition: 0.4s ease;
+  font-weight: 600;
+  float: right;
+
+}
+.end-data .nav-ul
+{
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+  float: left;
+  padding: 0;
+  margin-bottom: 0;
+
+}
+ }
+
+
+ @media screen and (max-width:992px)
+ {
+  .team-join p 
+  {
+    color: white;
+  }
+  .End-page
+  {
+    height: auto;
+  }
+.end-data .nav-ul
+{
+  position: absolute;
+  background-color: #0B5BCD;
+  background: linear-gradient(white,rgba(221, 232, 254, 0.729),rgba(179, 201, 250, 0.421));
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(8px);
+  top: 100%;
+  right: -200px;
+  display: block;
+  width: 200px;
+  min-height: 100vh;
+  text-align: center;
+  padding: 0;
+  transition: 0.5s ease;
+  padding-top: 25px;
+}
+.end-data .nav-ul.active
+{
+  right: 0px;
+}
+.end-data .nav-ul .li-nav
+{
+  line-height: 3;
+}
+.onebut 
+{
+  display: none;
+}
+/* navbar */
+.lift-logo .menu
+{
+  position: relative;
+  display: block;
+}
+.lift-logo .menu span
+{
+  transition: 0.5s ease;
+  transform-origin: right;
+}
+.lift-logo .menu.active span
+{
+  border: 2px solid red;
+}
+.lift-logo .menu.active span:nth-child(1)
+{
+  transform: rotate(-40deg);
+}
+.lift-logo .menu.active span:nth-child(2)
+{
+  display: none;
+}
+.lift-logo .menu.active span:nth-child(3)
+{
+  transform: rotate(40deg);
+}
+.lift-logo
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+ }
+
+
+@media screen and (max-width:768px)
+{
+  .submit-data
+  {
+    justify-content: center;
+  }
+  .out-box
+  {
+    display: none;
+  }
+}
+  
+@media screen and (max-width:576px)
+{
+  .two-but .Culture-but
+  {
+    background-color: white;
+  }
+  .join-ourTeam 
+  {
+    background:linear-gradient(rgba(0, 110, 255, 0.835)) , url(../img/jointeam.png);
+  }
+  .team-join h2 span
+  {
+    color: white;
+  }
+  .Process-icon
+{
+  position: absolute;
+  top: -10px;
+  left: 95px;
+  transform: translateY(-50%);
+}
+.two-but 
+{
+  text-align: end;
+  justify-content: center;
+}
+
+.box-career .careerdata h5
+{
+  text-align: center;
+}
+.careerbox
+{
+  text-align: center;
+}
+}
+
+@media screen and (max-width:506px)
+{
+  
+  
+  
+}
+@media screen and (max-width:535px)
+{
+  .nav-li
+  {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width:535px)
+{
+  .team-join{
+    margin-top: 28px;
+  }
+  .box-career .careerbox h1
+  {
+    font-size: 50px;
+    margin: 14px 0;
+  }
+}
+@media screen and (max-width:444px)
+{
+  .nav-li 
+  {
+    text-align: center;
+    justify-content: center;
+  }
+  .end-data .end-ul
+  {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width:470px)
+{
+  .box-career .careerbox h1
+  {
+    font-size: 40px;
+    line-height: 1.3;
+  }
+  .careerbox p
+  {
+    font-size: 20px;
+    text-align: center;
+  }
+  .data-skills
+  {
+    margin: 20px 0;
+  }
+  .data-skills h2
+  {
+    font-size: 40px;
+    text-align: center;
+  }
+}
+
+
+ /* end data start*/
+.End-page
+{
+  background: url(../img/end-background.png);
+  background-position: center;
+  background-size: cover;
+}
+.logo-to-end
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.logo-to-end img
+{
+  height: 50px;
+  width: 200px;
+}
+.end-data .end-ul
+{
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+.end-data .end-ul .li-end a
+{
+  text-decoration: none;
+  list-style-type: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+}
+.app-icon
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  
+}
+.app-icon i
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width:  38px;
+  height: 38px;
+  background-color: white;
+  color: var(--blue-color);
+  border-radius: 50%;
+  font-size: 20px;
+  box-shadow: 0 0 20px #0B5BCD;
+  transition: 0.4s ease;
+}
+.app-icon i:hover
+{
+ transform: translateY(-4px);
+}
+.location
+{
+  text-align: center;
+}
+ /* end data end*/
