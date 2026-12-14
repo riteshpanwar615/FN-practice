@@ -1,11 +1,16 @@
+
+
+
 $('.your-class').slick({
-  infinite: true,
-  speed: 300,
+  centerMode: true,
+  centerPadding: '0px',
+  // spaceBetween : '20px', 
   slidesToShow: 3,
   slidesToScroll: 3,
   autoplay: true, 
-  autoplaySpeed: 3000,
-  loop:true,
+  autoplaySpeed: 2000,
+  speed: 1000,
+  dots: true,
   responsive: [
     {
       breakpoint: 1024,
@@ -40,11 +45,14 @@ $('.your-class').slick({
       
     }
     
+    
     // You can unslick at a given breakpoint now by adding:
     // settings: "unslick"
     // instead of a settings object
   ]
 });
+    
+   
 
 // JS CODE FOR CAREER TAB SWITCHING 
 let navButton = document.querySelectorAll('.nav-button');
