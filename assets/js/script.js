@@ -4,7 +4,6 @@
 $('.your-class').slick({
   centerMode: true,
   centerPadding: '0px',
-  // spaceBetween : '20px', 
   slidesToShow: 3,
   slidesToScroll: 3,
   autoplay: true, 
